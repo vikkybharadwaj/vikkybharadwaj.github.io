@@ -74,7 +74,7 @@
     },
     {
       "key": "commits",
-      "value": "1,122",
+      "value": "1,123",
       "label": "commits shipped",
       "caption": "across 5 repos \u00b7 2026 to date",
       "accent": "g"
